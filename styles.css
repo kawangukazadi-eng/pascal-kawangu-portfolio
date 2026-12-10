@@ -11,3 +11,5 @@
 .project-bullets li,.experience-bullets li{margin:6px 0}
 .project-body{min-width:0}
 @media(max-width:650px){.profile-art{min-height:300px}.profile-photo{width:205px}}
+
+.project-photo-card{overflow:hidden}.project-photo{display:block;width:100%;height:280px;object-fit:cover;background:#e8edf2}.project-photo-contain{object-fit:contain;padding:22px;background:#f0ede7}.photo-caption{margin-top:14px;color:#8f9eae;font:10px 'DM Mono',monospace;letter-spacing:.04em}
